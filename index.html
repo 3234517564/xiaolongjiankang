@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>心情打卡 App 下载</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .download-section {
+            margin: 30px 0;
+        }
+        .download-button {
+            display: inline-block;
+            padding: 15px 30px;
+            margin: 10px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .download-button:hover {
+            background-color: #45a049;
+        }
+        .android-button {
+            background-color: #4CAF50;
+        }
+        .ios-button {
+            background-color: #007AFF;
+        }
+        .ios-button:hover {
+            background-color: #0056b3;
+        }
+        .note {
+            margin-top: 40px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>心情打卡 App 下载</h1>
+        
+        <div class="download-section">
+            <h2>安卓版</h2>
+            <a href="心情打卡（安卓）.apk" class="download-button android-button">下载 APK</a>
+        </div>
+        
+        <div class="download-section">
+            <h2>苹果版</h2>
+            <a href="心情打卡（苹果）.ipa" class="download-button ios-button">下载 IPA</a>
+        </div>
+        
+        <div class="note">
+            <p>注意：苹果版需要通过 TestFlight 或企业证书安装</p>
+            <p>安卓版直接下载安装即可</p>
+        </div>
+    </div>
+</body>
+</html>
